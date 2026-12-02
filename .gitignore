@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 训练与推理产物
+runs/
+weights/
+*.engine
+*.onnx
+*.cache
+
+# 第三方源码副本（应通过 requirements 安装，不 vendored 进仓库）
+ultralytics/
+
+# 大文件与素材
+*.mp4
+*.avi
+*.psd
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# DSH 本机产物（记忆库、代码索引缓存，删了会重建，不应进仓库）
+.dsh-meow/
+.dsh-code-index/
